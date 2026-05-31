@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Expo 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>TECH EXPO 2026</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+   
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2 id="typing"></h2>
+      <p>Innovation • Coding • Robotics • Future Tech</p>
+      <button onclick="openForm()">Register Now</button>
+      <p id="msg"></p>
+      <img class="robot" src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" alt="Robot">
+    </div>
+
+  </section>
+  <div id="registerForm" class="popup">
+  <h2>Register for Tech Expo 2026</h2>
+
+  <input type="text" placeholder="Full Name"><br><br>
+
+  <input type="email" placeholder="Email"><br><br>
+
+  
+<label>Select Event:</label><br>
+
+<select>
+  <option>Coding Contest</option>
+  <option>Robotics Show</option>
+  <option>Web Design</option>
+  <option>Project Expo</option>
+  <option>Quiz Competition</option>
+  <option>Gaming Tournament</option>
+  <option>Cyber Security Chellange</option>
+  <option>App Development</option>
+  <option>Tech Talks</option>
+  <option>Hackathon</option>
+  <option>AI workshop</option>
+  <option>Cloud Computing</option>
+</select>
+
+<br><br>
+<input type="email" placeholder="College Name"><br><br>
+
+<input type="email" placeholder=" Contact Number"><br><br>
+
+
+  <button onclick="submitForm()">Submit</button>
+  <button onclick="closeForm()">Close</button>
+</div>
+
+
+  <!-- Events -->
+   <section class="events" id="events">
+    <h2>Expo Events</h2>
+  <div class="card-container">
+  <div class="card">
+  <h3>💻 Coding Contest</h3>
+  <p>Test your programming skills.</p>
+  </div>
+
+  <div class="card">
+  <h3>🤖 Robotics Show</h3>
+  <p>Explore smart robot projects.</p>
+  </div>
+
+  <div class="card">
+  <h3>🌐 Web Design</h3>
+  <p>Create creative websites live.</p>
+  </div>
+
+<div class="card">
+  <h3>🚀 Project Expo</h3>
+  <p>Present innovative technical ideas.</p>
+</div>
+
+<div class="card">
+  <h3>🧠 Quiz Competition</h3>
+  <p>Technical and aptitude quiz.</p>
+</div>
+
+<div class="card">
+  <h3>🎮 Gaming Tournament</h3>
+  <p>Compete in exciting games.</p>
+</div>
+
+<div class="card">
+  <h3>🔒 Cyber Security Challenge</h3>
+  <p>Solve security-related tasks.</p>
+</div>
+
+<div class="card">
+  <h3>📱 App Development</h3>
+  <p>Build innovative mobile apps.</p>
+</div>
+
+<div class="card">
+  <h3>🎤 Tech Talk</h3>
+  <p>Listen to industry experts.</p>
+</div>
+
+<div class="card">
+  <h3>⚡ Hackathon</h3>
+  <p>24-hour coding challenge.</p>
+</div>
+
+<div class="card">
+  <h3>🤖 AI Workshop</h3>
+  <p>Learn Artificial Intelligence basics.</p>
+</div>
+
+<div class="card">
+  <h3>☁️ Cloud Computing</h3>
+  <p>Explore cloud technologies.</p>
+</div> 
+  </div>
+</section>
+
+  <!-- Gallery -->
+  <section class="gallery" id="gallery">
+    <h2>Technology Gallery</h2>
+
+    <div class="gallery-box">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="">
+      <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1" alt="">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: techexpo@gmail.com</p>
+    <p>Phone: +91 6383596030</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Technical Expo | Designed using HTML CSS JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
